@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우정열 | Counsel Lab · 계산상담학</title>
+<meta name="description" content="우정열의 계산상담학 연구 포트폴리오. 상담 대화에서 개인특이적 네트워크를 탐구하고 상담자를 위한 도구를 개발합니다.">
+<link rel="icon" href="images/network.png">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#about">소개로 건너뛰기</a>
+<header>
+<nav class="wrap" aria-label="주 메뉴">
+<a class="logo" href="#hero"><img src="images/network.png" alt="">Counsel Lab<span>.</span></a>
+<div id="menu">
+<a href="#about">소개</a><a href="#skills">연구 방법</a><a href="#projects">프로젝트</a><a href="#contact">연락하기</a>
+</div>
+<button id="theme" aria-label="다크 모드" type="button">☾</button>
+<button id="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu" type="button">☰</button>
+</nav>
+</header>
+<main>
+<section id="hero">
+<div class="wrap cover">
+<img class="face" src="images/banner.png" alt="점과 선으로 이어진 네트워크가 사람의 옆얼굴을 이루는 Counsel Lab 배너">
+<div class="intro">
+<p class="label">Computational Counseling</p>
+<h1>Counsel Lab<span>.</span></h1>
+<p class="slogan">상담학의 새로운 미래를 열다</p>
+<p class="typing">Counseling × Data Science × AI Technology</p>
+<a class="btn" href="#projects">프로젝트 살펴보기 <span>↓</span></a>
+</div></div>
+</section>
+<section id="about" class="wrap block split">
+<div><p class="label">01 / About</p><h2>우정열</h2><p>한남대학교 일반대학원 상담학 석사과정</p></div>
+<div><h3>한 사람의 변화를 상담 대화에서 어떻게 읽을 수 있을까요?</h3>
+<p>저는 상담을 공부하며 상담자가 내담자의 이야기를 정리하고 함께 살펴볼 수 있는 도구를 만듭니다. 같은 ‘불안’이라도 누군가에게는 회피에 앞서 나타나고, 다른 누군가에게는 관계를 피한 뒤에 커질 수 있습니다.</p>
+<p>상담 축어록에서 생각, 감정, 행동이 어떻게 이어지는지 찾고 회기마다 그 연결이 어떻게 달라지는지 살펴보는 것이 제 연구의 출발점입니다.</p>
+<a class="link" href="https://cafe.naver.com/counsellab">Counsel Lab 카페 방문하기 ↗</a></div>
+</section>
+<section id="skills" class="block tint"><div class="wrap">
+<p class="label">02 / Skills &amp; Methods</p><h2>계산상담학 연구 모형</h2>
+<div class="model">
+<div><small>Foundation</small><h3>Counseling</h3>상담학<hr>과정기반치료<br>네트워크 심리측정</div>
+<b aria-hidden="true">→</b>
+<div class="core"><small>Core Approach</small><img src="images/network.png" alt="다섯 개의 노드로 구성된 네트워크"><h3>Idiographic Networks</h3>개인특이적 네트워크</div>
+<b aria-hidden="true">↗<br>↘</b>
+<div class="branches"><div><h3>Research</h3>상담학 연구 및 방법론 개발</div><div><h3>Engineering</h3>AI 시스템 및 디바이스 개발</div></div>
+</div>
+<div class="base"><div aria-hidden="true">↑　 ↑　 ↑</div><h3>Data Science × AI Technology</h3>전 연구·개발 과정의 방법론적·기술적 기반</div>
+<div class="methods">
+<article><h3>상담 과정 분석</h3><p>과정기반치료(PBT)의 확장된 진화 메타모형(EEMM)을 바탕으로 발화에 나타난 심리적 과정을 분류합니다.</p></article>
+<article><h3>자연어처리와 심리측정</h3><p>Python으로 발화에서 관계 후보를 추출하고, R과 네트워크 분석을 활용해 개인 내 연결의 변화를 탐색합니다.</p></article>
+<article><h3>멀티모달 AI</h3><p>텍스트, 음성, 행동 자료를 같은 시간축에서 비교하고 상담자가 해석의 근거를 확인할 수 있는 방법을 연구하고자 합니다.</p></article>
+</div></div></section>
+<section id="projects" class="wrap block">
+<p class="label">03 / Projects</p><h2>연구와 개발</h2>
+<div class="cards">
+<article><small>Project 001</small><h3>로샤95</h3><p>로르샤흐 검사와 관련된 자료를 다루는 심리평가 도구입니다.</p><a class="link" href="https://github.com/PassionWoo/Rorschach95">Rorschach 95 ↗</a></article>
+<article><small>Project 002</small><h3>PBT Curve Map</h3><p>상담에서 발견한 심리적 과정을 노드로 표시하고, 관계를 화살표로 연결해 사례를 개념화합니다.</p><a class="link" href="https://passionwoo.github.io/PBT_Curve_Map/">도구 열기 ↗</a></article>
+<article><small>Project 003 · 연구 구상</small><h3>모듈형 멀티모달 AI 플랫폼</h3><p>상담 연구에 필요한 음성 전사, 언어 분석, 네트워크 시각화 기능을 선택해 조합하는 플랫폼을 구상하고 있습니다.</p></article>
+</div>
+<h3 class="repoTitle">GitHub 공개 저장소</h3>
+<div id="filters" role="group" aria-label="개발 언어 필터"></div>
+<div id="repos" aria-live="polite"></div>
+</section>
+<section id="contact" class="block tint"><div class="wrap split">
+<div><p class="label">04 / Contact</p><h2>연구 교류와 협업</h2>
+<p>연구 제안이나 도구 사용에 관한 의견을 남겨주세요.<br>내담자 정보나 상담 기록은 입력하지 마세요.</p>
+<a class="link" href="https://cafe.naver.com/counsellab">카페에서 교류하기 ↗</a></div>
+<form novalidate method="post" action="https://formspree.io/f/maejlbgk">
+<label for="name">이름</label><input id="name" name="name" autocomplete="name" required maxlength="80" aria-describedby="name-msg"><small id="name-msg"></small>
+<label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-msg"><small id="email-msg"></small>
+<label for="message">메시지</label><textarea id="message" name="message" rows="5" required maxlength="3000" aria-describedby="message-msg"></textarea><small id="message-msg"></small>
+<button type="submit" class="btn">메시지 보내기 <span>↗</span></button>
+<p id="result" role="status"></p>
+</form></div></section>
+</main>
+<footer class="wrap">© 2026 우정열 · Counsel Lab <a href="https://github.com/PassionWoo">GitHub ↗</a><a href="https://cafe.naver.com/counsellab">네이버 카페 ↗</a></footer>
+<button id="top" type="button" aria-label="맨 위로 가기" hidden>↑</button>
+</body></html>
